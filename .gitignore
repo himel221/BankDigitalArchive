@@ -1,0 +1,10 @@
+﻿node_modules/
+dist/
+bin/
+obj/
+.vs/
+*.user
+*.suo
+.env
+storage/
+frontend_ts_backup/node_modules/

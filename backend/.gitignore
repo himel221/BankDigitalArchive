@@ -1,0 +1,6 @@
+bin/
+obj/
+*.user
+.vs/
+BankArchive.Api/storage/
+appsettings.Production.json
