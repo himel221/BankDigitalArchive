@@ -1,0 +1,61 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\BankDigitalArchive\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6F2C3B1E-4A7D-4C8E-9B21-3D5E7F9A1B20}|BankArchive.Api\\BankArchive.Api.csproj|d:\\bankdigitalarchive\\backend\\bankarchive.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F2C3B1E-4A7D-4C8E-9B21-3D5E7F9A1B20}|BankArchive.Api\\BankArchive.Api.csproj|solutionrelative:bankarchive.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6F2C3B1E-4A7D-4C8E-9B21-3D5E7F9A1B20}|BankArchive.Api\\BankArchive.Api.csproj|d:\\bankdigitalarchive\\backend\\bankarchive.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{6F2C3B1E-4A7D-4C8E-9B21-3D5E7F9A1B20}|BankArchive.Api\\BankArchive.Api.csproj|solutionrelative:bankarchive.api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{c3d4e5f6-a7b8-9012-cdef-ab3456789012}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\BankDigitalArchive\\backend\\BankArchive.Api\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "BankArchive.Api\\appsettings.Development.json",
+              "ToolTip": "D:\\BankDigitalArchive\\backend\\BankArchive.Api\\appsettings.Development.json",
+              "RelativeToolTip": "BankArchive.Api\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-24T04:06:41.455Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\BankDigitalArchive\\backend\\BankArchive.Api\\appsettings.json",
+              "RelativeDocumentMoniker": "BankArchive.Api\\appsettings.json",
+              "ToolTip": "D:\\BankDigitalArchive\\backend\\BankArchive.Api\\appsettings.json",
+              "RelativeToolTip": "BankArchive.Api\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-21T06:22:50.057Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
